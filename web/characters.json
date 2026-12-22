@@ -1,0 +1,407 @@
+{
+ "comment": "キャラクター定義（高品質3D素材版）。名前は仮（ユーザーが後から決定）。portraitはユーザーが用意した絵（白背景を透明化、絵自体は無改変）。bodyは実在のフリー3Dモデル(GLB)。clipsetはアニメーション素材の骨格(man/woman)。tintは色違い用の色調。",
+ "characters": [
+  {
+   "id": "char1",
+   "name": "キャラ1",
+   "note": "名前は後から",
+   "portrait": "assets/portraits/char1.png",
+   "body": "assets/models/michelle.glb",
+   "clipset": "woman",
+   "tint": "#ffffff",
+   "color": "#2f6fd0",
+   "pants": "#20304a",
+   "accent": "#e33f2f",
+   "skin": "#e8b08a",
+   "hair": "#20242c",
+   "speed": 4.2,
+   "jumpPower": 15.5,
+   "maxHp": 100,
+   "attacks": {
+    "light": {
+     "damage": 5,
+     "range": 82,
+     "startup": 5,
+     "active": 4,
+     "recovery": 9,
+     "knockback": 3,
+     "driveDmg": 20,
+     "hitstun": 12,
+     "blockstun": 8
+    },
+    "medium": {
+     "damage": 7,
+     "range": 88,
+     "startup": 9,
+     "active": 5,
+     "recovery": 14,
+     "knockback": 4,
+     "driveDmg": 30,
+     "hitstun": 15,
+     "blockstun": 11
+    },
+    "heavy": {
+     "damage": 10,
+     "range": 94,
+     "startup": 13,
+     "active": 6,
+     "recovery": 20,
+     "knockback": 6,
+     "driveDmg": 45,
+     "hitstun": 19,
+     "blockstun": 14
+    },
+    "special": {
+     "damage": 7,
+     "startup": 14,
+     "recovery": 22,
+     "projectileSpeed": 8.5,
+     "driveDmg": 30
+    },
+    "super": {
+     "damage": 24,
+     "startup": 18,
+     "recovery": 30,
+     "projectileSpeed": 12,
+     "knockback": 10,
+     "driveDmg": 60
+    }
+   }
+  },
+  {
+   "id": "char2",
+   "name": "キャラ2",
+   "note": "名前は後から",
+   "portrait": "assets/portraits/char2.png",
+   "body": "assets/models/soldier.glb",
+   "clipset": "man",
+   "tint": "#ffffff",
+   "color": "#c93a4a",
+   "pants": "#3a2030",
+   "accent": "#f2b035",
+   "skin": "#c98a5e",
+   "hair": "#101216",
+   "speed": 4.0,
+   "jumpPower": 15.0,
+   "maxHp": 100,
+   "attacks": {
+    "light": {
+     "damage": 5,
+     "range": 82,
+     "startup": 5,
+     "active": 4,
+     "recovery": 9,
+     "knockback": 3,
+     "driveDmg": 20,
+     "hitstun": 12,
+     "blockstun": 8
+    },
+    "medium": {
+     "damage": 8,
+     "range": 90,
+     "startup": 10,
+     "active": 5,
+     "recovery": 15,
+     "knockback": 5,
+     "driveDmg": 32,
+     "hitstun": 16,
+     "blockstun": 11
+    },
+    "heavy": {
+     "damage": 11,
+     "range": 96,
+     "startup": 14,
+     "active": 6,
+     "recovery": 21,
+     "knockback": 7,
+     "driveDmg": 48,
+     "hitstun": 20,
+     "blockstun": 15
+    },
+    "special": {
+     "damage": 8,
+     "startup": 15,
+     "recovery": 23,
+     "projectileSpeed": 8.0,
+     "driveDmg": 32
+    },
+    "super": {
+     "damage": 24,
+     "startup": 18,
+     "recovery": 30,
+     "projectileSpeed": 12,
+     "knockback": 10,
+     "driveDmg": 60
+    }
+   }
+  },
+  {
+   "id": "char3",
+   "name": "キャラ3",
+   "note": "名前は後から",
+   "portrait": "assets/portraits/char3.png",
+   "body": "assets/models/mannequin-man.glb",
+   "clipset": "man",
+   "tint": "#e8e8f0",
+   "color": "#7a4fd0",
+   "pants": "#2c2440",
+   "accent": "#35c8e3",
+   "skin": "#d8d8e0",
+   "hair": "#30303c",
+   "speed": 4.1,
+   "jumpPower": 15.2,
+   "maxHp": 100,
+   "attacks": {
+    "light": {
+     "damage": 5,
+     "range": 82,
+     "startup": 5,
+     "active": 4,
+     "recovery": 9,
+     "knockback": 3,
+     "driveDmg": 20,
+     "hitstun": 12,
+     "blockstun": 8
+    },
+    "medium": {
+     "damage": 7,
+     "range": 88,
+     "startup": 9,
+     "active": 5,
+     "recovery": 14,
+     "knockback": 4,
+     "driveDmg": 30,
+     "hitstun": 15,
+     "blockstun": 11
+    },
+    "heavy": {
+     "damage": 10,
+     "range": 94,
+     "startup": 13,
+     "active": 6,
+     "recovery": 20,
+     "knockback": 6,
+     "driveDmg": 45,
+     "hitstun": 19,
+     "blockstun": 14
+    },
+    "special": {
+     "damage": 7,
+     "startup": 14,
+     "recovery": 22,
+     "projectileSpeed": 8.5,
+     "driveDmg": 30
+    },
+    "super": {
+     "damage": 24,
+     "startup": 18,
+     "recovery": 30,
+     "projectileSpeed": 12,
+     "knockback": 10,
+     "driveDmg": 60
+    }
+   }
+  },
+  {
+   "id": "char4",
+   "name": "キャラ4",
+   "note": "名前は後から",
+   "portrait": "assets/portraits/char4.png",
+   "body": "assets/models/michelle.glb",
+   "clipset": "woman",
+   "tint": "#ffd9c2",
+   "color": "#2fae6f",
+   "pants": "#17382a",
+   "accent": "#ffe93d",
+   "skin": "#e8b08a",
+   "hair": "#4a2c14",
+   "speed": 4.3,
+   "jumpPower": 15.6,
+   "maxHp": 98,
+   "attacks": {
+    "light": {
+     "damage": 5,
+     "range": 82,
+     "startup": 5,
+     "active": 4,
+     "recovery": 9,
+     "knockback": 3,
+     "driveDmg": 20,
+     "hitstun": 12,
+     "blockstun": 8
+    },
+    "medium": {
+     "damage": 7,
+     "range": 88,
+     "startup": 9,
+     "active": 5,
+     "recovery": 14,
+     "knockback": 4,
+     "driveDmg": 30,
+     "hitstun": 15,
+     "blockstun": 11
+    },
+    "heavy": {
+     "damage": 10,
+     "range": 94,
+     "startup": 13,
+     "active": 6,
+     "recovery": 20,
+     "knockback": 6,
+     "driveDmg": 45,
+     "hitstun": 19,
+     "blockstun": 14
+    },
+    "special": {
+     "damage": 7,
+     "startup": 14,
+     "recovery": 22,
+     "projectileSpeed": 8.5,
+     "driveDmg": 30
+    },
+    "super": {
+     "damage": 24,
+     "startup": 18,
+     "recovery": 30,
+     "projectileSpeed": 12,
+     "knockback": 10,
+     "driveDmg": 60
+    }
+   }
+  },
+  {
+   "id": "char5",
+   "name": "キャラ5",
+   "note": "名前は後から",
+   "portrait": "assets/portraits/char5.png",
+   "body": "assets/models/soldier.glb",
+   "clipset": "man",
+   "tint": "#c2cede",
+   "color": "#d07a2f",
+   "pants": "#40342a",
+   "accent": "#35e0c8",
+   "skin": "#c98a5e",
+   "hair": "#101216",
+   "speed": 3.9,
+   "jumpPower": 14.8,
+   "maxHp": 104,
+   "attacks": {
+    "light": {
+     "damage": 5,
+     "range": 82,
+     "startup": 5,
+     "active": 4,
+     "recovery": 9,
+     "knockback": 3,
+     "driveDmg": 20,
+     "hitstun": 12,
+     "blockstun": 8
+    },
+    "medium": {
+     "damage": 8,
+     "range": 90,
+     "startup": 10,
+     "active": 5,
+     "recovery": 15,
+     "knockback": 5,
+     "driveDmg": 32,
+     "hitstun": 16,
+     "blockstun": 11
+    },
+    "heavy": {
+     "damage": 11,
+     "range": 96,
+     "startup": 14,
+     "active": 6,
+     "recovery": 21,
+     "knockback": 7,
+     "driveDmg": 48,
+     "hitstun": 20,
+     "blockstun": 15
+    },
+    "special": {
+     "damage": 8,
+     "startup": 15,
+     "recovery": 23,
+     "projectileSpeed": 8.0,
+     "driveDmg": 32
+    },
+    "super": {
+     "damage": 24,
+     "startup": 18,
+     "recovery": 30,
+     "projectileSpeed": 12,
+     "knockback": 10,
+     "driveDmg": 60
+    }
+   }
+  },
+  {
+   "id": "char6",
+   "name": "キャラ6",
+   "note": "名前は後から",
+   "portrait": "assets/portraits/char6.png",
+   "body": "assets/models/mannequin-woman.glb",
+   "clipset": "woman",
+   "tint": "#d8f0e8",
+   "color": "#d04f7a",
+   "pants": "#40242c",
+   "accent": "#7dff9a",
+   "skin": "#d8d8e0",
+   "hair": "#30303c",
+   "speed": 4.2,
+   "jumpPower": 15.4,
+   "maxHp": 100,
+   "attacks": {
+    "light": {
+     "damage": 5,
+     "range": 82,
+     "startup": 5,
+     "active": 4,
+     "recovery": 9,
+     "knockback": 3,
+     "driveDmg": 20,
+     "hitstun": 12,
+     "blockstun": 8
+    },
+    "medium": {
+     "damage": 7,
+     "range": 88,
+     "startup": 9,
+     "active": 5,
+     "recovery": 14,
+     "knockback": 4,
+     "driveDmg": 30,
+     "hitstun": 15,
+     "blockstun": 11
+    },
+    "heavy": {
+     "damage": 10,
+     "range": 94,
+     "startup": 13,
+     "active": 6,
+     "recovery": 20,
+     "knockback": 6,
+     "driveDmg": 45,
+     "hitstun": 19,
+     "blockstun": 14
+    },
+    "special": {
+     "damage": 7,
+     "startup": 14,
+     "recovery": 22,
+     "projectileSpeed": 8.5,
+     "driveDmg": 30
+    },
+    "super": {
+     "damage": 24,
+     "startup": 18,
+     "recovery": 30,
+     "projectileSpeed": 12,
+     "knockback": 10,
+     "driveDmg": 60
+    }
+   }
+  }
+ ]
+}

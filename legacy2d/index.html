@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>STREET CLASH - 格闘ゲーム システム先行版</title>
+<style>
+  html,body{margin:0;padding:0;background:#0b0d14;color:#fff;font-family:sans-serif;height:100%;overflow:hidden}
+  #wrap{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%}
+  canvas{width:min(100vw,177.78vh);height:auto;aspect-ratio:16/9;background:#141828;touch-action:none}
+  #touch{display:none;width:min(100vw,960px);justify-content:space-between;padding:6px;box-sizing:border-box;gap:6px}
+  .tgroup{display:flex;gap:6px;flex-wrap:wrap}
+  .tbtn{background:#232842;color:#fff;border:2px solid #556;border-radius:10px;padding:12px 10px;font-size:15px;min-width:52px;text-align:center;user-select:none;-webkit-user-select:none;touch-action:none}
+  .tbtn:active{background:#ffd83d;color:#111}
+  @media (pointer:coarse){ #touch{display:flex} }
+  #help{font-size:12px;color:#9aa3c7;text-align:center;padding:4px}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="touch">
+    <div class="tgroup">
+      <div class="tbtn" data-tk="left">◀</div>
+      <div class="tbtn" data-tk="right">▶</div>
+      <div class="tbtn" data-tk="jump">跳</div>
+      <div class="tbtn" data-tk="crouch">屈</div>
+      <div class="tbtn" data-tk="guard">守</div>
+    </div>
+    <div class="tgroup">
+      <div class="tbtn" data-tk="light">弱</div>
+      <div class="tbtn" data-tk="heavy">強</div>
+      <div class="tbtn" data-tk="special">必殺</div>
+      <div class="tbtn" data-tk="super">超必</div>
+    </div>
+  </div>
+  <div id="help">1P: A/D 移動 W 跳 S 屈 F 弱 G 強 H 必殺 J 超必殺 K ガード ／ 2P: 矢印キー , 弱 . 強 / 必殺 M 超必殺 0 ガード ／ Esc・P 一時停止 ／ 選択画面で M: CPU⇔2人対戦</div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
